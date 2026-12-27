@@ -80,3 +80,9 @@ Python, Pandas, NumPy, Matplotlib, Jupyter Notebook, HTML, CSS, JavaScript.
 - Orders and customers are counted distinctly.
 - The dashboard is an HTML file and does not require Power BI.
 - Monetary values are shown in GBP (£), consistent with the source dataset/dashboard context.
+
+## Dataset Download
+
+The cleaned e-commerce dataset is available here:
+
+[Download Ecommerce_Cleaned_Data.csv](https://drive.google.com/file/d/1AO3aHfeC7EQ_NNOEINChoYq2mVMXY69N/view?usp=sharing)

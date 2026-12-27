@@ -1,0 +1,10 @@
+DATA VALIDATION SUMMARY
+Rows: 392692
+Columns: 15
+Duplicate rows: 0
+Missing cells: 0
+Invalid InvoiceDate values: 0
+Rows with Quantity <= 0: 0
+Rows with UnitPrice < 0: 0
+
+Note: Non-positive quantities may represent returns/credit adjustments in retail transaction data and should not automatically be deleted.
